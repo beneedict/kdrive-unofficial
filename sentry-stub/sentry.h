@@ -7,7 +7,7 @@
  * configured by upstream and without pulling sentry-native (and its
  * bundled crashpad) into Fedora.
  *
- * The symbol set mirrors what kDrive 3.8.7 actually uses:
+ * The symbol set mirrors what kDrive 4.0.4 actually uses:
  *   $ grep -rhoE '\bsentry_[a-z_0-9]+\b' src test --include=*.cpp --include=*.h | sort -u
  *
  * License: MIT (this file contains no code from sentry-native)
@@ -78,10 +78,14 @@ void sentry_options_set_handler_path(sentry_options_t *opts, const char *path);
 void sentry_options_set_handler_pathw(sentry_options_t *opts, const wchar_t *path);
 void sentry_options_set_database_path(sentry_options_t *opts, const char *path);
 void sentry_options_set_database_pathw(sentry_options_t *opts, const wchar_t *path);
+/* Consent: der Stub lädt nie hoch, die Freigabe ist daher wirkungslos. */
+void sentry_options_set_require_user_consent(sentry_options_t *opts, int val);
 
 /* Lifecycle. */
 int sentry_init(sentry_options_t *options);
 void sentry_close(void);
+void sentry_user_consent_give(void);
+void sentry_user_consent_revoke(void);
 
 /* Values. */
 sentry_value_t sentry_value_new_null(void);

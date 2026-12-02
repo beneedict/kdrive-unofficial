@@ -82,6 +82,10 @@ void sentry_options_set_database_pathw(sentry_options_t *opts, const wchar_t *pa
     (void) opts;
     (void) path;
 }
+void sentry_options_set_require_user_consent(sentry_options_t *opts, int val) {
+    (void) opts;
+    (void) val;
+}
 
 int sentry_init(sentry_options_t *options) {
     free(options);
@@ -89,6 +93,8 @@ int sentry_init(sentry_options_t *options) {
 }
 
 void sentry_close(void) {}
+void sentry_user_consent_give(void) {}
+void sentry_user_consent_revoke(void) {}
 
 sentry_value_t sentry_value_new_null(void) {
     return sentry_value_null_value;
