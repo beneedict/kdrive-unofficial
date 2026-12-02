@@ -2,8 +2,8 @@
 %global         _hardened_build 1
 
 Name:           kdrive-unofficial
-Version:        3.8.8
-Release:        2%{?dist}
+Version:        4.0.4
+Release:        1%{?dist}
 Summary:        Unofficial build of the Infomaniak kDrive desktop sync client
 License:        GPL-3.0-or-later AND MIT AND Apache-2.0 AND BSD-2-Clause
 URL:            https://github.com/Infomaniak/desktop-kDrive
@@ -160,6 +160,8 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/io.github.bene
 %{_datadir}/kDrive_client
 
 %changelog
+* Mon Nov 30 2026 Benedikt Nimmervoll <beneedict@users.noreply.github.com> - 4.0.4-1
+- Update to kDrive 4.0.4.
 * Thu Nov 19 2026 Benedikt Nimmervoll <beneedict@users.noreply.github.com> - 3.8.8-2
 - Markenfreigabe von Infomaniak dokumentiert (TRADEMARK_NOTICE.md).
 - App-Menüeintrag als "kDrive (unofficial)" gekennzeichnet.
